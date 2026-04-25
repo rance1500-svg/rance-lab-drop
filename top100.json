@@ -1,0 +1,802 @@
+[
+  {
+    "rank": 1,
+    "n": "Ryan Breslow",
+    "e": "Ryan@ryanbreslow.com",
+    "o": "Bolt / Love.com",
+    "cat": "tech",
+    "reason": "Board member, Bolt founder ($11B valuation), direct capital + tech ecosystem access"
+  },
+  {
+    "rank": 2,
+    "n": "Nuno Goncalves Pedro",
+    "e": "nuno@chamaeleon.vc",
+    "o": "Chamaeleon VC",
+    "cat": "vc",
+    "reason": "Active VC investing in promising companies, direct fund access"
+  },
+  {
+    "rank": 3,
+    "n": "Stan Sung",
+    "e": "stansung@genrichfamilyoffice.com",
+    "o": "GENRICH Family Office",
+    "cat": "vc",
+    "reason": "Family office — single-check large allocations, ideal for platform investment"
+  },
+  {
+    "rank": 4,
+    "n": "Eric Ball",
+    "e": "eric@impactvc.com",
+    "o": "Impact VC",
+    "cat": "vc",
+    "reason": "Impact-focused VC, aligns with culture + community thesis"
+  },
+  {
+    "rank": 5,
+    "n": "Justin Donald",
+    "e": "justin@lifestyleinvestor.com",
+    "o": "Lifestyle Investor",
+    "cat": "vc",
+    "reason": "Lifestyle Investor network, cashflow-focused capital, author + community"
+  },
+  {
+    "rank": 6,
+    "n": "Jason Felts",
+    "e": "jason@feltsfam.org",
+    "o": "Virgin / Richard Branson partner",
+    "cat": "vc",
+    "reason": "Virgin ecosystem access, Branson partner — mega brand + capital network"
+  },
+  {
+    "rank": 7,
+    "n": "Hamet Watt",
+    "e": "Hamet@share.vc",
+    "o": "Share Ventures",
+    "cat": "vc",
+    "reason": "Share Ventures founder, culture-tech investor, strategic board potential"
+  },
+  {
+    "rank": 8,
+    "n": "Marc Byers",
+    "e": "marc@protecttheculture.net",
+    "o": "Protect The Culture / 2035 Ventures",
+    "cat": "vc",
+    "reason": "Culture-first VC, connections + strategies + execution"
+  },
+  {
+    "rank": 9,
+    "n": "Yves LJ",
+    "e": "yves@aperturevc.com",
+    "o": "Aperture VC",
+    "cat": "vc",
+    "reason": "VC fund, connecting aligned people — warm intro machine"
+  },
+  {
+    "rank": 10,
+    "n": "Zach Lipson",
+    "e": "zach@expa.com",
+    "o": "Expa",
+    "cat": "vc",
+    "reason": "Expa studio (Garrett Camp / Uber co-founder ecosystem), startup builder"
+  },
+  {
+    "rank": 11,
+    "n": "Neil Devani",
+    "e": "neil@necessary.vc",
+    "o": "Necessary Ventures",
+    "cat": "vc",
+    "reason": "Active VC, necessary ventures fund"
+  },
+  {
+    "rank": 12,
+    "n": "Ajay Relan",
+    "e": "ajay@slauson.co",
+    "o": "Slauson & Co.",
+    "cat": "vc",
+    "reason": "Slauson & Co. — LA-based culture + commerce VC, deep community roots"
+  },
+  {
+    "rank": 13,
+    "n": "Adrienne Kruse",
+    "e": "Adrienne@tylergroup.llc",
+    "o": "Sway Ventures",
+    "cat": "vc",
+    "reason": "Connecting creative with financing — bridge between worlds"
+  },
+  {
+    "rank": 14,
+    "n": "Bruce Hamilton",
+    "e": "bruce@everybody.ventures",
+    "o": "Everybody Ventures",
+    "cat": "tech",
+    "reason": "Merging pop culture and technology — direct thesis alignment"
+  },
+  {
+    "rank": 15,
+    "n": "JJ",
+    "e": "jj@rx3ventures.com",
+    "o": "Rx3 Ventures",
+    "cat": "vc",
+    "reason": "Consumer-focused VC fund"
+  },
+  {
+    "rank": 16,
+    "n": "Jon Jorgenson",
+    "e": "jj@lavainvestments.com",
+    "o": "Lava Investments",
+    "cat": "vc",
+    "reason": "Investment fund, active capital deployment"
+  },
+  {
+    "rank": 17,
+    "n": "goke",
+    "e": "goke.olubusi@magic.fund",
+    "o": "MAGIC Fund",
+    "cat": "vc",
+    "reason": "MAGIC Fund — incepting solutions, emerging fund manager"
+  },
+  {
+    "rank": 18,
+    "n": "ajay nwosu",
+    "e": "ajay@ajaynwosu.co",
+    "o": "COACT Capital",
+    "cat": "vc",
+    "reason": "COACT Capital — active investor"
+  },
+  {
+    "rank": 19,
+    "n": "Tim Ellis",
+    "e": "Tim@relativityspace.com",
+    "o": "Relativity Space",
+    "cat": "tech",
+    "reason": "CEO of $4.2B rocket company — top-tier founder network, board-level access"
+  },
+  {
+    "rank": 20,
+    "n": "Lorenzo De Medici",
+    "e": "lorenzodemedi@yahoo.com",
+    "o": "Medici Bank",
+    "cat": "tech",
+    "reason": "Renaissance family heritage, fintech/banking — generational wealth lineage"
+  },
+  {
+    "rank": 21,
+    "n": "Devo Harris",
+    "e": "devo@adventr.ai",
+    "o": "Adventr AI",
+    "cat": "tech",
+    "reason": "AI video platform founder, music-to-tech crossover, deep industry ties"
+  },
+  {
+    "rank": 22,
+    "n": "Moniladai Coley",
+    "e": "m.coley@ceran-international.com",
+    "o": "Ceran International / Eight Star Diamonds",
+    "cat": "tech",
+    "reason": "Chairman & CEO across luxury, tech, diamonds — global capital network"
+  },
+  {
+    "rank": 23,
+    "n": "iAsia",
+    "e": "iAsia.Brown@gmail.com",
+    "o": "Microsoft",
+    "cat": "tech",
+    "reason": "Microsoft executive, \"The Powerstrip\" connector — tech giant access"
+  },
+  {
+    "rank": 24,
+    "n": "Alex Tsai",
+    "e": "alextsaich@gmail.com",
+    "o": "Alibaba",
+    "cat": "tech",
+    "reason": "Alibaba connection — gateway to Asian tech + commerce ecosystem"
+  },
+  {
+    "rank": 25,
+    "n": "Eddie Valcin",
+    "e": "eddie.valcin@tiktok.com",
+    "o": "TikTok",
+    "cat": "tech",
+    "reason": "TikTok executive — platform distribution for IP + content"
+  },
+  {
+    "rank": 26,
+    "n": "Justin Washington",
+    "e": "justin@snap.com",
+    "o": "Snapchat",
+    "cat": "tech",
+    "reason": "Snap executive — social platform partnerships for creator tools"
+  },
+  {
+    "rank": 27,
+    "n": "Nadine Michel",
+    "e": "Nadine.michel@wpp.com",
+    "o": "WPP / OpenX",
+    "cat": "tech",
+    "reason": "WPP (world largest ad holding co) — brand partnership pipeline"
+  },
+  {
+    "rank": 28,
+    "n": "Clinton Sparks",
+    "e": "clinton@globalgamingleague.com",
+    "o": "Global Gaming League",
+    "cat": "tech",
+    "reason": "Gaming league founder, building cultural brands — entertainment-tech bridge"
+  },
+  {
+    "rank": 29,
+    "n": "Lorel Scott",
+    "e": "lorel.scott@startupstarter.co",
+    "o": "StartupStarter",
+    "cat": "tech",
+    "reason": "Startup ecosystem builder, accelerator access"
+  },
+  {
+    "rank": 30,
+    "n": "Walter Tucker IV",
+    "e": "wtuckeriv@isd.lacounty.gov",
+    "o": "LA County / Delete the Divide",
+    "cat": "tech",
+    "reason": "LA County digital equity lead — $78M DTD partnership, government access"
+  },
+  {
+    "rank": 31,
+    "n": "Rodney King",
+    "e": "rodneyking@apple.com",
+    "o": "Apple",
+    "cat": "tech",
+    "reason": "Apple executive — platform + distribution access"
+  },
+  {
+    "rank": 32,
+    "n": "Tedla Khan",
+    "e": "tedla.khan@gs.com",
+    "o": "Goldman Sachs",
+    "cat": "finance",
+    "reason": "Goldman Sachs — top-tier investment bank, deal flow + capital markets"
+  },
+  {
+    "rank": 33,
+    "n": "Octavius (Ted) Reid",
+    "e": "octavius.reid.iii@ms.com",
+    "o": "Morgan Stanley",
+    "cat": "finance",
+    "reason": "Morgan Stanley wealth management — UHNW client network"
+  },
+  {
+    "rank": 34,
+    "n": "Justin McCurdy",
+    "e": "jmccurdy@mwestasset.com",
+    "o": "Manhattan West",
+    "cat": "finance",
+    "reason": "Manhattan West financial advisor — asset management + capital strategy"
+  },
+  {
+    "rank": 35,
+    "n": "Brian Murphy",
+    "e": "bmurphy@portad.com",
+    "o": "Portfolio Advisors",
+    "cat": "finance",
+    "reason": "Portfolio Advisors — institutional capital allocation"
+  },
+  {
+    "rank": 36,
+    "n": "Sulaiman Muhammad",
+    "e": "sulaiman@thesmaoffice.com",
+    "o": "SM Advisors",
+    "cat": "finance",
+    "reason": "SM Advisors — strategic financial advisory"
+  },
+  {
+    "rank": 37,
+    "n": "Karim Webb",
+    "e": "Karim@karimwebb.com",
+    "o": "Webb Investments",
+    "cat": "finance",
+    "reason": "Webb Investments — community-focused investor, Inglewood roots"
+  },
+  {
+    "rank": 38,
+    "n": "Alan Smith",
+    "e": "alan.smith@caa.com",
+    "o": "CAA",
+    "cat": "ent",
+    "reason": "CAA agent — top talent agency, deal packaging for film/music/brand"
+  },
+  {
+    "rank": 39,
+    "n": "Justin Castillo",
+    "e": "justin.castillo@caa.com",
+    "o": "CAA",
+    "cat": "ent",
+    "reason": "CAA agent (Chris Bosh agent) — sports-entertainment crossover"
+  },
+  {
+    "rank": 40,
+    "n": "Mark Cheatham",
+    "e": "Mark.Cheatham@caa.com",
+    "o": "CAA",
+    "cat": "ent",
+    "reason": "CAA agent — talent packaging + brand deals"
+  },
+  {
+    "rank": 41,
+    "n": "Jacob MacDonald",
+    "e": "Jmacdonald@teamwass.com",
+    "o": "Wasserman",
+    "cat": "ent",
+    "reason": "Wasserman — sports + entertainment agency, brand partnerships"
+  },
+  {
+    "rank": 42,
+    "n": "Constance Schwartz Morini",
+    "e": "cs@smac-ent.com",
+    "o": "SMAC Entertainment",
+    "cat": "ent",
+    "reason": "SMAC Entertainment powerhouse — Michael Strahan empire builder"
+  },
+  {
+    "rank": 43,
+    "n": "Gordon Bijelonic",
+    "e": "gb@gordonbijelonic.com",
+    "o": "Films / The Advisors",
+    "cat": "ent",
+    "reason": "Film financing + advisory — entertainment capital access"
+  },
+  {
+    "rank": 44,
+    "n": "Greg Johnson",
+    "e": "gjohnson@rangemp.com",
+    "o": "Range Media Partners",
+    "cat": "ent",
+    "reason": "Range Media Partners — next-gen talent management + venture"
+  },
+  {
+    "rank": 45,
+    "n": "Montrel McKay",
+    "e": "montrel@hoorae.co",
+    "o": "HOORAE / Issa Rae",
+    "cat": "ent",
+    "reason": "Issa Rae empire (HOORAE) — content + brand + venture platform model"
+  },
+  {
+    "rank": 46,
+    "n": "Ricky Lawson",
+    "e": "ricky@parkwood-ent.com",
+    "o": "Parkwood Entertainment",
+    "cat": "ent",
+    "reason": "Beyonce / Parkwood — top-tier entertainment infrastructure"
+  },
+  {
+    "rank": 47,
+    "n": "Big Jon Platt",
+    "e": "bigjon@emimusicpub.com",
+    "o": "EMI Music Publishing",
+    "cat": "music",
+    "reason": "President EMI Music Publishing — controls catalog worth billions"
+  },
+  {
+    "rank": 48,
+    "n": "Eesean Bolden",
+    "e": "eesean.bolden@me.com",
+    "o": "Warner Records",
+    "cat": "music",
+    "reason": "SVP A&R Warner Records — major label executive, direct deal access"
+  },
+  {
+    "rank": 49,
+    "n": "Dana Sano",
+    "e": "dana.sano@umusic.com",
+    "o": "Republic Records",
+    "cat": "music",
+    "reason": "Republic Records (UMG) — #1 label, artist + brand partnerships"
+  },
+  {
+    "rank": 50,
+    "n": "Nicholas Buckwalter",
+    "e": "nicholas@dogma-studios.com",
+    "o": "Suno",
+    "cat": "music",
+    "reason": "Suno ($2.45B) — Rance is board member, key relationship for AI music"
+  },
+  {
+    "rank": 51,
+    "n": "Ra",
+    "e": "Radjhuty@suno.com",
+    "o": "Suno",
+    "cat": "music",
+    "reason": "Suno team — direct line into AI music platform Rance advises"
+  },
+  {
+    "rank": 52,
+    "n": "Jennifer Drake",
+    "e": "jennifer.drake@sonyatv.com",
+    "o": "Sony ATV",
+    "cat": "music",
+    "reason": "Sony ATV music publishing — catalog deals + sync licensing"
+  },
+  {
+    "rank": 53,
+    "n": "Jenny Drake",
+    "e": "jennifer.drake@umusic.com",
+    "o": "Universal Music Publishing",
+    "cat": "music",
+    "reason": "UMPG executive — publishing deals + creative sync"
+  },
+  {
+    "rank": 54,
+    "n": "Brandra Ringo",
+    "e": "brandra.ringo@umusic.com",
+    "o": "UMG / Warner Chappell A&R",
+    "cat": "music",
+    "reason": "A&R at major publishers — artist deals + creative partnerships"
+  },
+  {
+    "rank": 55,
+    "n": "John Ehmann",
+    "e": "je@thegamma.com",
+    "o": "Gamma",
+    "cat": "media",
+    "reason": "Gamma — music distribution + tech platform"
+  },
+  {
+    "rank": 56,
+    "n": "Shayla Cowan",
+    "e": "shayla@willpackerprods.com",
+    "o": "Will Packer Productions",
+    "cat": "film",
+    "reason": "Will Packer Productions — $1B+ box office, film packaging power"
+  },
+  {
+    "rank": 57,
+    "n": "Anthony Hemingway",
+    "e": "ah@ahp.film",
+    "o": "Anthony Hemingway Productions",
+    "cat": "film",
+    "reason": "A-list director (Snowfall, Power) — film/TV production partnerships"
+  },
+  {
+    "rank": 58,
+    "n": "Malcolm Spellman",
+    "e": "Giantspaceship@hotmail.com",
+    "o": "Snowfall spinoff",
+    "cat": "film",
+    "reason": "Showrunner (Falcon & Winter Soldier, Snowfall) — IP creation power"
+  },
+  {
+    "rank": 59,
+    "n": "Travon Free",
+    "e": "tfreework@gmail.com",
+    "o": "The Unreasonable",
+    "cat": "film",
+    "reason": "Oscar-winning filmmaker — premium content creation + distribution"
+  },
+  {
+    "rank": 60,
+    "n": "Joy Taylor",
+    "e": "joy@joytaylormedia.com",
+    "o": "Stones Way Media",
+    "cat": "film",
+    "reason": "Media personality + production company — content + brand platform"
+  },
+  {
+    "rank": 61,
+    "n": "B. Amechi",
+    "e": "19keys@19keys.com",
+    "o": "19Keys",
+    "cat": "film",
+    "reason": "19Keys — massive audience, financial literacy + culture platform"
+  },
+  {
+    "rank": 62,
+    "n": "Shawn Finnie",
+    "e": "sfinnie@oscars.org",
+    "o": "The Academy (Oscars)",
+    "cat": "film",
+    "reason": "Academy of Motion Picture Arts — prestige + industry access"
+  },
+  {
+    "rank": 63,
+    "n": "Tashanea Whitlow",
+    "e": "Tashanea.whitlow@fox.com",
+    "o": "Good Day New York / Fox",
+    "cat": "film",
+    "reason": "Fox TV anchor — media exposure + press access"
+  },
+  {
+    "rank": 64,
+    "n": "Troy",
+    "e": "troy@earnyourleisure.com",
+    "o": "Earn Your Leisure",
+    "cat": "media",
+    "reason": "EYL — #1 business podcast, massive Black entrepreneurship audience"
+  },
+  {
+    "rank": 65,
+    "n": "Gail Mitchell",
+    "e": "gail.mitchell@billboard.com",
+    "o": "Billboard",
+    "cat": "media",
+    "reason": "Billboard journalist — industry press, narrative control"
+  },
+  {
+    "rank": 66,
+    "n": "Datwon Thomas",
+    "e": "datwon@vibe.com",
+    "o": "Vibe / Billboard",
+    "cat": "media",
+    "reason": "Vibe/Billboard — dual platform media influence"
+  },
+  {
+    "rank": 67,
+    "n": "Trent Clark",
+    "e": "trent.clark@tmz.com",
+    "o": "TMZ",
+    "cat": "film",
+    "reason": "TMZ — massive media reach, entertainment news pipeline"
+  },
+  {
+    "rank": 68,
+    "n": "Vivien Lewit",
+    "e": "vlewit@google.com",
+    "o": "YouTube / Google",
+    "cat": "media",
+    "reason": "YouTube executive — platform distribution + creator economy"
+  },
+  {
+    "rank": 69,
+    "n": "Adam McFarland",
+    "e": "Mcfarlanda@google.com",
+    "o": "YouTube / Google",
+    "cat": "media",
+    "reason": "YouTube executive — content partnerships + platform access"
+  },
+  {
+    "rank": 70,
+    "n": "DeMira Pierre",
+    "e": "demirapierre@google.com",
+    "o": "YouTube / Google",
+    "cat": "media",
+    "reason": "YouTube executive — creator programs + music vertical"
+  },
+  {
+    "rank": 71,
+    "n": "Glenn Ginsburg",
+    "e": "glenn@qyoutv.com",
+    "o": "QYOU Media",
+    "cat": "marketing",
+    "reason": "QYOU Media — driving scaled impact for brands, media distribution"
+  },
+  {
+    "rank": 72,
+    "n": "Travis",
+    "e": "ts@worldstarhiphop.com",
+    "o": "WorldStarHipHop",
+    "cat": "media",
+    "reason": "WSHH — massive urban media platform, content distribution"
+  },
+  {
+    "rank": 73,
+    "n": "KC",
+    "e": "karen@alwayscivil.com",
+    "o": "Always Civil",
+    "cat": "marketing",
+    "reason": "Karen Civil — top digital marketing strategist, dot connector"
+  },
+  {
+    "rank": 74,
+    "n": "Keenan Beasley",
+    "e": "kbeasley@supplyfactoryholdings.com",
+    "o": "Supply Factory Holdings",
+    "cat": "marketing",
+    "reason": "Ex-VP L'Oreal, Supply Factory founder — brand building + deal making"
+  },
+  {
+    "rank": 75,
+    "n": "Marquise Watson",
+    "e": "Mwatson@la-lakers.com",
+    "o": "Los Angeles Lakers",
+    "cat": "marketing",
+    "reason": "LA Lakers marketing — sports brand partnerships + arena access"
+  },
+  {
+    "rank": 76,
+    "n": "C Bosh",
+    "e": "chrisbosh@chrisbosh.com",
+    "o": "Chris Bosh",
+    "cat": "sports",
+    "reason": "NBA Hall of Famer, tech investor — athlete-to-mogul network"
+  },
+  {
+    "rank": 77,
+    "n": "Paul Finamore",
+    "e": "paul.finamore@espn.com",
+    "o": "ESPN / Andscape",
+    "cat": "sports",
+    "reason": "ESPN/Andscape — sports media + Black culture storytelling"
+  },
+  {
+    "rank": 78,
+    "n": "Kimsly Quezada",
+    "e": "kimsly.quezada@nfl.com",
+    "o": "NFL",
+    "cat": "sports",
+    "reason": "NFL — sports league partnerships + entertainment programming"
+  },
+  {
+    "rank": 79,
+    "n": "Erikk Aldridge",
+    "e": "erikkorion@gmail.com",
+    "o": "LA28 Olympics",
+    "cat": "sports",
+    "reason": "LA28 Olympics — once-in-a-generation cultural moment access"
+  },
+  {
+    "rank": 80,
+    "n": "Cierra Carter",
+    "e": "cierra@lapoltlaw.com",
+    "o": "LaPolt Law",
+    "cat": "legal",
+    "reason": "LaPolt Law — top entertainment law firm, deal structuring"
+  },
+  {
+    "rank": 81,
+    "n": "Jasmine Rasool",
+    "e": "jasmine@gdrfirm.com",
+    "o": "Granderson Des Rochers",
+    "cat": "legal",
+    "reason": "GDR — elite entertainment law, deal negotiation + IP protection"
+  },
+  {
+    "rank": 82,
+    "n": "Scott Budnick",
+    "e": "smb@1community.com",
+    "o": "1 Community",
+    "cat": "community",
+    "reason": "Anti-Recidivism Coalition founder, film producer — social impact capital"
+  },
+  {
+    "rank": 83,
+    "n": "Judge Songhai",
+    "e": "judgesonghai@gmail.com",
+    "o": "LA County Justice Dept",
+    "cat": "community",
+    "reason": "LA County judge — government access + justice reform partnerships"
+  },
+  {
+    "rank": 84,
+    "n": "Aisha Thompson",
+    "e": "thompsonaisha14@yahoo.com",
+    "o": "City of Inglewood",
+    "cat": "community",
+    "reason": "Inglewood elected official — local government for QOZ + development"
+  },
+  {
+    "rank": 85,
+    "n": "Jonathan Braver",
+    "e": "jonathan@braverhospitality.com",
+    "o": "Braver Hospitality",
+    "cat": "realestate",
+    "reason": "Hospitality CEO — venue + experience partnerships"
+  },
+  {
+    "rank": 86,
+    "n": "Jennifer Pauline",
+    "e": "jenniferp@sohohouse.com",
+    "o": "Soho House",
+    "cat": "realestate",
+    "reason": "Soho House — premium member club, networking + events access"
+  },
+  {
+    "rank": 87,
+    "n": "Ari Brown",
+    "e": "Ari@coterie-mgmt.com",
+    "o": "Coterie Management / UTA",
+    "cat": "ent",
+    "reason": "UTA talent management — deal packaging + brand partnerships"
+  },
+  {
+    "rank": 88,
+    "n": "Jermaine Jamison",
+    "e": "jermaine.jamison@ampf.com",
+    "o": "Ameriprise Financial",
+    "cat": "ent",
+    "reason": "Private wealth management at Ameriprise — capital access"
+  },
+  {
+    "rank": 89,
+    "n": "Damon Thomas",
+    "e": "Damonthomas@me.com",
+    "o": "Underdogs / Pentagon Entertainment",
+    "cat": "ent",
+    "reason": "Grammy-winning producer turned entertainment mogul"
+  },
+  {
+    "rank": 90,
+    "n": "Andrew Leib",
+    "e": "andrew.leib@redlightmanagement.com",
+    "o": "Red Light Management",
+    "cat": "ent",
+    "reason": "Red Light — major artist management (Chris Stapleton, Dave Matthews)"
+  },
+  {
+    "rank": 91,
+    "n": "Cora Richardson",
+    "e": "cora@arocfoundation.org",
+    "o": "Apple / AROC Foundation",
+    "cat": "tech",
+    "reason": "Apple employee + foundation — tech giant access + philanthropy"
+  },
+  {
+    "rank": 92,
+    "n": "Peter Benedicto",
+    "e": "peter@antisocialsocialclub.com",
+    "o": "Marquee Brands",
+    "cat": "tech",
+    "reason": "Marquee Brands (ASSC) — streetwear-to-corporate brand building"
+  },
+  {
+    "rank": 93,
+    "n": "Bijan Mawji",
+    "e": "b@mawji.vc",
+    "o": "Bitcoin / Sabotage Records",
+    "cat": "music",
+    "reason": "VC + crypto + music — multi-sector capital access"
+  },
+  {
+    "rank": 94,
+    "n": "Jason Witt",
+    "e": "jason.witt@hollywoodparkca.com",
+    "o": "Hollywood Park Management",
+    "cat": "ent",
+    "reason": "Hollywood Park (SoFi Stadium complex) — venue + development access"
+  },
+  {
+    "rank": 95,
+    "n": "Julie Pilat",
+    "e": "Julie@fyi.fyi",
+    "o": "FYI",
+    "cat": "marketing",
+    "reason": "Champion of Creatives — community builder + brand amplification"
+  },
+  {
+    "rank": 96,
+    "n": "Alexandra Rossi",
+    "e": "alex@wearekaleidoscope.co",
+    "o": "Kaleidoscope",
+    "cat": "marketing",
+    "reason": "Turning ideas into businesses — brand strategy + execution"
+  },
+  {
+    "rank": 97,
+    "n": "Alexander Leichtman-Levine",
+    "e": "ahlevine@horizon-reg.com",
+    "o": "Horizon Regulatory",
+    "cat": "finance",
+    "reason": "Regulatory advisory — compliance + institutional finance access"
+  },
+  {
+    "rank": 98,
+    "n": "Josh Kirk",
+    "e": "josh@solidaequity.com",
+    "o": "Solida Equity",
+    "cat": "vc",
+    "reason": "VC — Beverly Hills equity network"
+  },
+  {
+    "rank": 99,
+    "n": "Mike Carpenter",
+    "e": "Mike@xfactor.io",
+    "o": "XFactor.io",
+    "cat": "tech",
+    "reason": "XFactor platform — tech ecosystem access"
+  },
+  {
+    "rank": 100,
+    "n": "Lenny Bazemore",
+    "e": "Hello@lennybazemore.com",
+    "o": "Bazemore Ventures",
+    "cat": "vc",
+    "reason": "Emerging VC — venture fund access"
+  }
+]

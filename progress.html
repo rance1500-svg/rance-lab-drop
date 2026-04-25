@@ -1,0 +1,101 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Top 100 — Live Send</title>
+<style>
+:root{--bg:#0a0a0a;--ink:#f4f1ea;--mute:#9a958c;--line:#1f1d1a;--gold:#c8a45c;--ok:#5fd39f;--err:#ff6b6b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"SF Pro Display",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:48px 24px}
+.mark{font-family:Georgia,serif;letter-spacing:.18em;font-size:11px;color:var(--gold);text-transform:uppercase;margin-bottom:24px}
+h1{font-family:Georgia,serif;font-weight:400;font-size:42px;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--mute);font-size:14px;margin-bottom:36px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px}
+.stat{border:1px solid var(--line);border-radius:14px;padding:20px;background:rgba(255,255,255,.012)}
+.stat .k{font-size:11px;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+.stat .v{font-family:Georgia,serif;font-size:34px;margin-top:6px}
+.stat.ok .v{color:var(--ok)} .stat.err .v{color:var(--err)}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:10px 0 28px}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--ok));transition:width .6s ease;width:0%}
+.log{border:1px solid var(--line);border-radius:14px;padding:4px 0;background:#060606;max-height:520px;overflow:auto;font-family:"SF Mono",Menlo,monospace;font-size:12px;line-height:1.9}
+.log .row{padding:4px 20px;border-bottom:1px solid #111;white-space:nowrap}
+.log .row:last-child{border-bottom:none}
+.log .t{color:var(--mute)}
+.log .ok{color:var(--ok)}
+.log .err{color:var(--err)}
+.log .dry{color:var(--gold)}
+.log .n{color:var(--ink)}
+.pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-right:8px;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.85)}}
+.done .pulse{background:var(--mute);animation:none}
+.foot{margin-top:28px;text-align:center;color:#5a564e;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+a.kill{color:var(--err);text-decoration:none;border:1px solid var(--err);padding:8px 14px;border-radius:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+</style></head>
+<body><div class="wrap">
+<div class="mark">Rance 1500 &middot; Top 100 Send &middot; Live</div>
+<h1 id="title"><span class="pulse" id="pulse"></span>Firing…</h1>
+<div class="sub" id="sub">Apple Mail · iCloud · 30s pacing · PID 45987</div>
+
+<div class="stats">
+  <div class="stat"><div class="k">Progress</div><div class="v" id="pct">0%</div></div>
+  <div class="stat ok"><div class="k">Sent</div><div class="v" id="sent">0</div></div>
+  <div class="stat err"><div class="k">Errors</div><div class="v" id="errs">0</div></div>
+  <div class="stat"><div class="k">ETA</div><div class="v" id="eta">—</div></div>
+</div>
+
+<div class="bar"><div class="fill" id="fill"></div></div>
+
+<div class="log" id="log"><div class="row t">waiting for log…</div></div>
+
+<div class="foot">auto-refresh every 5s &middot; log: send_log.txt &middot; <span id="updated">—</span></div>
+</div>
+
+<script>
+const LOG_URL = './send_log.txt';
+const TOTAL = 100;
+
+async function tick(){
+  try{
+    const r = await fetch(LOG_URL + '?t=' + Date.now());
+    const txt = await r.text();
+    const lines = txt.trim().split('\n').filter(Boolean);
+    const log = document.getElementById('log');
+    log.innerHTML = '';
+    let sent=0, errs=0, last=0, done=false;
+    for(const ln of lines){
+      const m = ln.match(/\[(\d\d:\d\d:\d\d)\]\s+(.*)/);
+      if(!m) continue;
+      const [_, t, rest] = m;
+      let cls = 'n';
+      if(/ OK /.test(rest)){ cls='ok'; sent++; }
+      else if(/ ERR/.test(rest)){ cls='err'; errs++; }
+      else if(/ DRY /.test(rest)){ cls='dry'; }
+      const numMatch = rest.match(/^\s*(\d+)\/100/);
+      if(numMatch) last = Math.max(last, parseInt(numMatch[1]));
+      if(/=== DONE ===/.test(rest)){ done = true; }
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.innerHTML = `<span class="t">[${t}]</span> <span class="${cls}">${rest.replace(/</g,'&lt;').replace(/>/g,'&gt;')}</span>`;
+      log.appendChild(row);
+    }
+    log.scrollTop = log.scrollHeight;
+    const pct = Math.round((last/TOTAL)*100);
+    document.getElementById('pct').textContent = pct + '%';
+    document.getElementById('sent').textContent = sent;
+    document.getElementById('errs').textContent = errs;
+    document.getElementById('fill').style.width = pct + '%';
+    const remaining = TOTAL - last;
+    const mins = Math.max(0, Math.round(remaining * 30 / 60));
+    document.getElementById('eta').textContent = done ? 'DONE' : (mins + 'm');
+    document.getElementById('updated').textContent = 'updated ' + new Date().toLocaleTimeString();
+    if(done){
+      document.body.classList.add('done');
+      document.getElementById('title').innerHTML = '<span class="pulse" id="pulse"></span>Complete.';
+      document.getElementById('sub').textContent = `${sent} sent · ${errs} errors · Apple Mail · iCloud`;
+    }
+  }catch(e){
+    document.getElementById('sub').textContent = 'log not ready yet…';
+  }
+}
+tick();
+setInterval(tick, 5000);
+</script>
+</body></html>
